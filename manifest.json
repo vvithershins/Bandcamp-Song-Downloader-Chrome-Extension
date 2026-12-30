@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Bandcamp Play + Download",
+  "version": "1.0",
+  "description": "Adds a play-and-download button to Bandcamp songs.",
+  "permissions": ["webRequest", "downloads"],
+  "host_permissions": ["*://*.bandcamp.com/*", "*://*.bcbits.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["*://*.bandcamp.com/album/*", "*://*.bandcamp.com/track/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

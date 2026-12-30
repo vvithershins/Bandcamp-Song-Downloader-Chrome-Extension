@@ -1,0 +1,15 @@
+.bcpd-cell { width: 34px; vertical-align: middle; }
+.bcpd-button {
+  font: 11px/1 sans-serif;
+  white-space: nowrap;
+  padding: 4px 5px;
+  margin-right: 6px;
+  border: 1px solid #999;
+  border-radius: 3px;
+  background: #fff;
+  color: #222;
+  cursor: pointer;
+}
+.bcpd-button:hover { background: #e8e8e8; }
+.bcpd-button:disabled { opacity: 0.3; cursor: default; }
+.bcpd-busy { background: #ffe58a; }
